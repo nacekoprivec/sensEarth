@@ -1,0 +1,12 @@
+{
+  "stations": [
+    {
+      "station_id": "10061",
+      "name": "TEST ONLY - do not register",
+      "archive_label": "TEST ONLY",
+      "aquifer": "Apaško polje",
+      "longitude": 14.5,
+      "latitude": 46.0
+    }
+  ]
+}

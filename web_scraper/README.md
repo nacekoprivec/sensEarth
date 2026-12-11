@@ -100,10 +100,37 @@ Run with Docker Compose:
 - **ARSO historic (known sifra sensors)**:
   - Dry-run: `docker compose run scraper python arso_historic_import.py --dry-run --sifra 9275 --from 1994 --to 1994`
   - Ingest: `docker compose run scraper python arso_historic_import.py --ingest --sifra 9275 --from 1994 --to 1994`
+- **ARSO groundwater historic import** (discovers and registers one absolute-level sensor per station):
+  - Dry-run one station: `docker compose run --rm scraper python arso_groundwater_import.py --dry-run --sifra "<SIFRA_MM>" --from 1960 --to 1960 --catalog-source json --catalog-json "<container-path-to-reviewed-catalog.json>"`
+  - Ingest one station: `docker compose run --rm scraper python arso_groundwater_import.py --ingest --sifra "<SIFRA_MM>" --from 1960 --to 1960 --catalog-source json --catalog-json "<container-path-to-reviewed-catalog.json>"`
+  - Dry-run all stations: `docker compose run --rm scraper python arso_groundwater_import.py --dry-run --all-stations --from 1960 --to 1960 --catalog-source json --catalog-json "<container-path-to-reviewed-catalog.json>"`
+  - Ingest all stations: `docker compose run --rm scraper python arso_groundwater_import.py --ingest --all-stations --from 1960 --to 1960 --catalog-source json --catalog-json "<container-path-to-reviewed-catalog.json>"`
 - **Replay MinIO data**: `docker compose run scraper python minio_replay.py`
 
 Historic and MinIO replay are separate entrypoints — they are not flags on `scraper.py`.
 `arso_historic_import.py` only targets existing sensors with `metadata.sifra` (no `/register`).
+
+`arso_groundwater_import.py` uses the layer-23 ARSO GIS catalog by default. When
+that service is unavailable, an explicitly selected local JSON catalog can be
+used with `--catalog-source json --catalog-json <path>`. The catalog file must
+contain a top-level `stations` array of reviewed, real station records. Each
+record uses `station_id` (the exact archive-compatible `SIFRA_MM` string),
+`name`, `longitude`, and `latitude`; optional fields are `archive_label`,
+`aquifer` (sent as archive parameter `p_vodotok`), and `water_body_id`.
+Do not use test fixtures or invented station data for ingestion.
+
+Dry-run is the default and reads the catalog/archive to report what would be
+registered and ingested; it does not call middleware registration or ingest
+endpoints. Ingest mode first checks measurement provenance, then registers each
+station before fetching and sending its measurements. A station may remain
+registered if its archive fetch subsequently fails; rerunning is safe because
+the node and sensor hashes are stable. Groundwater measurements use source tags
+of the form `historic:arso:groundwater:<SIFRA_MM>`.
+
+For intentional bulk runs, `--all-stations` requires an explicit `--from` year.
+The single-station option `--sifra` can also be used with `--catalog-source
+arso_gis` when the GIS catalog is available. The JSON catalog path must be
+readable from the process/container running the command.
 
 ## Directory Structure
 
@@ -118,6 +145,8 @@ web_scraper/
 |- historic_import.py   # One-shot historic CSV import (generic file + config)
 |- arso_historic_import.py  # One-shot ARSO archive → known sifra sensors
 |- arso_historic/       # ARSO historic helpers (fetch/parse/guards)
+|- arso_groundwater_import.py  # One-shot ARSO groundwater register + backfill
+|- arso_groundwater/    # Groundwater catalog, registration, archive, and runner
 |- minio_replay.py      # One-shot MinIO raw-object replay
 |- state/               # Persistent state files (auto-generated)
 |- README.md
