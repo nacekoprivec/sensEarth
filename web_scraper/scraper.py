@@ -17,6 +17,7 @@ from extractors.xml_extractor import XMLExtractor
 from extractors.json_extractor import JSONExtractor
 from extractors.csv_extractor import CSVExtractor
 from extractors.html_extractor import HTMLExtractor
+from extractors.hf_radar_extractor import HFRadarExtractor
 
 from monitoring.client import emit_component_registration, emit_event, emit_metric, emit_heartbeat
 
@@ -26,7 +27,8 @@ EXTRACTOR_MAP = {
     "xml": XMLExtractor,
     "json": JSONExtractor,
     "csv": CSVExtractor,
-    "html": HTMLExtractor
+    "html": HTMLExtractor,
+    "hf_radar": HFRadarExtractor
 }
 
 API_URL = os.getenv("MIDDLEWARE_API")
@@ -153,7 +155,7 @@ class Scraper:
                 for m in sensor.get("measurements", []):
                     try:
                         ts = m["timestamp_utc"]
-                        normalized_ts = normalize_timestamp(ts)
+                        normalized_ts = normalize_timestamp(ts, self.scraper_config.get("source_timezone"))
                     except ValueError:
                         skipped_invalid_ts += 1
                         logger.warning(f"Skipping invalid timestamp: {ts}")

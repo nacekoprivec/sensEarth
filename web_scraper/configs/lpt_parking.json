@@ -1,0 +1,939 @@
+{
+  "configs": [
+    {
+      "config_name": "lpt_parking_bezigrad_en",
+      "scraper_config": {
+        "name": "LPT_Parking_bezigrad_en",
+        "description": "LPT daily-user parking availability at Be\u017eigrad",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/bezigrad-en']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:bezigrad-en",
+          "longitude": 14.508283138275146,
+          "latitude": 46.06250607325362,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Be\u017eigrad",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.508283138275146,
+            "latitude": 46.06250607325362,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Be\u017eigrad",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_bs4_i",
+      "scraper_config": {
+        "name": "LPT_Parking_bs4_i",
+        "description": "LPT daily-user parking availability at BS4/ I",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/bs4-i']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:bs4-i",
+          "longitude": 14.51415949137143,
+          "latitude": 46.08702736029492,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "BS4/ I",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.51415949137143,
+            "latitude": 46.08702736029492,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at BS4/ I",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_dolenjska_cesta_strelisce",
+      "scraper_config": {
+        "name": "LPT_Parking_dolenjska_cesta_strelisce",
+        "description": "LPT daily-user parking availability at Dolenjska cesta (Streli\u0161\u010de)",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/dolenjska-cesta-strelisce']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:dolenjska-cesta-strelisce",
+          "longitude": 14.517512619495392,
+          "latitude": 46.03929311664706,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Dolenjska cesta (Streli\u0161\u010de)",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.517512619495392,
+            "latitude": 46.03929311664706,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Dolenjska cesta (Streli\u0161\u010de)",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_gosarjeva_ulica",
+      "scraper_config": {
+        "name": "LPT_Parking_gosarjeva_ulica",
+        "description": "LPT daily-user parking availability at Gosarjeva ulica",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/gosarjeva-ulica']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:gosarjeva-ulica",
+          "longitude": 14.518057107925415,
+          "latitude": 46.07451080752406,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Gosarjeva ulica",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.518057107925415,
+            "latitude": 46.07451080752406,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Gosarjeva ulica",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_gospodarsko_razstavisce",
+      "scraper_config": {
+        "name": "LPT_Parking_gospodarsko_razstavisce",
+        "description": "LPT daily-user parking availability at Gospodarsko razstavi\u0161\u010de",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/gospodarsko-razstavisce']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:gospodarsko-razstavisce",
+          "longitude": 14.510096311569214,
+          "latitude": 46.061856541009675,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Gospodarsko razstavi\u0161\u010de",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.510096311569214,
+            "latitude": 46.061856541009675,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Gospodarsko razstavi\u0161\u010de",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_kranjceva_pop_tv",
+      "scraper_config": {
+        "name": "LPT_Parking_kranjceva_pop_tv",
+        "description": "LPT daily-user parking availability at Kranj\u010deva (Pop TV)",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/kranjceva-pop-tv']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:kranjceva-pop-tv",
+          "longitude": 14.522091150283813,
+          "latitude": 46.07022356922593,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Kranj\u010deva (Pop TV)",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.522091150283813,
+            "latitude": 46.07022356922593,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Kranj\u010deva (Pop TV)",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_linhartova",
+      "scraper_config": {
+        "name": "LPT_Parking_linhartova",
+        "description": "LPT daily-user parking availability at Linhartova",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/linhartova']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:linhartova",
+          "longitude": 14.509214693022047,
+          "latitude": 46.06290717826137,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Linhartova",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.509214693022047,
+            "latitude": 46.06290717826137,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Linhartova",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_povsetova_ulica",
+      "scraper_config": {
+        "name": "LPT_Parking_povsetova_ulica",
+        "description": "LPT daily-user parking availability at Pov\u0161etova ulica",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/povsetova-ulica']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:povsetova-ulica",
+          "longitude": 14.5291011,
+          "latitude": 46.0511346,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Pov\u0161etova ulica",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.5291011,
+            "latitude": 46.0511346,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Pov\u0161etova ulica",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_tivoli_i",
+      "scraper_config": {
+        "name": "LPT_Parking_tivoli_i",
+        "description": "LPT daily-user parking availability at Tivoli I.",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/tivoli-i']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:tivoli-i",
+          "longitude": 14.5004928,
+          "latitude": 46.0565273,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Tivoli I.",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.5004928,
+            "latitude": 46.0565273,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Tivoli I.",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_tivoli_ii",
+      "scraper_config": {
+        "name": "LPT_Parking_tivoli_ii",
+        "description": "LPT daily-user parking availability at Tivoli II.",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/tivoli-ii']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:tivoli-ii",
+          "longitude": 14.497146606445312,
+          "latitude": 46.059853923586026,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Tivoli II.",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.497146606445312,
+            "latitude": 46.059853923586026,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Tivoli II.",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_trg_mdb",
+      "scraper_config": {
+        "name": "LPT_Parking_trg_mdb",
+        "description": "LPT daily-user parking availability at Trg MDB",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/trg-mdb']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:trg-mdb",
+          "longitude": 14.4959492,
+          "latitude": 46.0471536,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Trg MDB",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.4959492,
+            "latitude": 46.0471536,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Trg MDB",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_trg_prekomorskih_brigad",
+      "scraper_config": {
+        "name": "LPT_Parking_trg_prekomorskih_brigad",
+        "description": "LPT daily-user parking availability at Trg prekomorskih brigad",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/trg-prekomorskih-brigad']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:trg-prekomorskih-brigad",
+          "longitude": 14.489327,
+          "latitude": 46.06857369999999,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Trg prekomorskih brigad",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.489327,
+            "latitude": 46.06857369999999,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at Trg prekomorskih brigad",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_zale_i",
+      "scraper_config": {
+        "name": "LPT_Parking_zale_i",
+        "description": "LPT daily-user parking availability at \u017dale I.",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/zale-i']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:zale-i",
+          "longitude": 14.528837,
+          "latitude": 46.0686235,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "\u017dale I.",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.528837,
+            "latitude": 46.0686235,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at \u017dale I.",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_zale_ii",
+      "scraper_config": {
+        "name": "LPT_Parking_zale_ii",
+        "description": "LPT daily-user parking availability at \u017dale II.",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/zale-ii']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:zale-ii",
+          "longitude": 14.5330841,
+          "latitude": 46.06822,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "\u017dale II.",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.5330841,
+            "latitude": 46.06822,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at \u017dale II.",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_zale_iii_soca",
+      "scraper_config": {
+        "name": "LPT_Parking_zale_iii_soca",
+        "description": "LPT daily-user parking availability at \u017dale III. - So\u010da",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/zale-iii-soca']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:zale-iii-soca",
+          "longitude": 14.5260283,
+          "latitude": 46.0679672,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "\u017dale III. - So\u010da",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.5260283,
+            "latitude": 46.0679672,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at \u017dale III. - So\u010da",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_zale_iv",
+      "scraper_config": {
+        "name": "LPT_Parking_zale_iv",
+        "description": "LPT daily-user parking availability at \u017dale IV.",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/zale-iv']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:zale-iv",
+          "longitude": 14.5270498,
+          "latitude": 46.069503,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "\u017dale IV.",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.5270498,
+            "latitude": 46.069503,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at \u017dale IV.",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "lpt_parking_zale_v_tomacevska_cesta",
+      "scraper_config": {
+        "name": "LPT_Parking_zale_v_tomacevska_cesta",
+        "description": "LPT daily-user parking availability at \u017dale V. (Toma\u010devska cesta)",
+        "target_url": "https://www.lpt.si/en/parking-facilities/parking-information/parking-availability-display",
+        "fetch_interval": 300,
+        "format": "html",
+        "root_tag": "//tr[td[1]/a[@href='https://www.lpt.si/en/parking-facilities/parking-locations-and-description/personal-vehicle-parking/zale-v-tomacevska-cesta']]/td[2]/div/p[2][number(normalize-space(.)) >= 0]",
+        "process_duplicate_raw": true,
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "LPT Parking Facility",
+          "node_serial": "lpt:zale-v-tomacevska-cesta",
+          "longitude": 14.5312624,
+          "latitude": 46.0748004,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "\u017dale V. (Toma\u010devska cesta)",
+            "sensor_name": "Available Parking Spaces",
+            "longitude": 14.5312624,
+            "latitude": 46.0748004,
+            "altitude": null,
+            "sensor_description": "Number of available daily-user parking spaces reported by LPT at \u017dale V. (Toma\u010devska cesta)",
+            "measurements": [
+              {
+                "value": "text",
+                "timestamp_utc": null
+              }
+            ],
+            "sensor_type": {
+              "name": "available_parking_spaces",
+              "phenomenon": "Available Parking Spaces",
+              "unit": "count",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

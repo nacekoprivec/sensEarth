@@ -1,0 +1,1819 @@
+{
+  "configs": [
+    {
+      "config_name": "sensware_noise_domzale_trznica_zahod_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_domzale_trznica_zahod_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Tr\u017enica zahod",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1280&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:7b09798e-b909-4379-e79d-08df1a2c6e4e",
+          "longitude": 14.594159,
+          "latitude": 46.138402,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Tr\u017enica zahod",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 14.594159,
+            "latitude": 46.138402,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Tr\u017enica zahod, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_domzale_trznica_zahod_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_domzale_trznica_zahod_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Tr\u017enica zahod",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1279&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:7b09798e-b909-4379-e79d-08df1a2c6e4e",
+          "longitude": 14.594159,
+          "latitude": 46.138402,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Tr\u017enica zahod",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 14.594159,
+            "latitude": 46.138402,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Tr\u017enica zahod, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_kr_mlaka_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_kr_mlaka_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Mlaka",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=600&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:5d83beff-104a-481c-b843-08dd51ab5358",
+          "longitude": 14.351654,
+          "latitude": 46.273148,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Mlaka",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 14.351654,
+            "latitude": 46.273148,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Mlaka, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_kr_mlaka_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_kr_mlaka_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Mlaka",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=599&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:5d83beff-104a-481c-b843-08dd51ab5358",
+          "longitude": 14.351654,
+          "latitude": 46.273148,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Mlaka",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 14.351654,
+            "latitude": 46.273148,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Mlaka, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_krg_mojstrana_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_krg_mojstrana_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Mojstrana",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1333&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:70ba3d3b-5904-4efd-e8b3-08df43bcf410",
+          "longitude": 13.9388,
+          "latitude": 46.4605,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Mojstrana",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 13.9388,
+            "latitude": 46.4605,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Mojstrana, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_krg_mojstrana_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_krg_mojstrana_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Mojstrana",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1332&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:70ba3d3b-5904-4efd-e8b3-08df43bcf410",
+          "longitude": 13.9388,
+          "latitude": 46.4605,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Mojstrana",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 13.9388,
+            "latitude": 46.4605,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Mojstrana, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_krg_podbreg_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_krg_podbreg_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Podbreg",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1069&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:dcfbc73d-4b9f-434e-77c5-08de7e979cae",
+          "longitude": 13.7835,
+          "latitude": 46.4835,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Podbreg",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 13.7835,
+            "latitude": 46.4835,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Podbreg, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_krg_podbreg_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_krg_podbreg_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Podbreg",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1068&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:dcfbc73d-4b9f-434e-77c5-08de7e979cae",
+          "longitude": 13.7835,
+          "latitude": 46.4835,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Podbreg",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 13.7835,
+            "latitude": 46.4835,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Podbreg, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_litija_gabrovka_2_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_litija_gabrovka_2_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Gabrovka 2",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1295&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:46382ecc-5977-452c-d75c-08df3f22ff7a",
+          "longitude": 14.986537,
+          "latitude": 46.001012,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Gabrovka 2",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 14.986537,
+            "latitude": 46.001012,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Gabrovka 2, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_litija_gabrovka_2_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_litija_gabrovka_2_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Gabrovka 2",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1294&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:46382ecc-5977-452c-d75c-08df3f22ff7a",
+          "longitude": 14.986537,
+          "latitude": 46.001012,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Gabrovka 2",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 14.986537,
+            "latitude": 46.001012,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Gabrovka 2, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_litija_gabrovka_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_litija_gabrovka_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Gabrovka",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1204&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:7cfa76b9-323e-41fb-6bc9-08dee1a4225b",
+          "longitude": 14.988211,
+          "latitude": 46.00099,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Gabrovka",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 14.988211,
+            "latitude": 46.00099,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Gabrovka, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_litija_gabrovka_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_litija_gabrovka_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Gabrovka",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1203&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:7cfa76b9-323e-41fb-6bc9-08dee1a4225b",
+          "longitude": 14.988211,
+          "latitude": 46.00099,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Gabrovka",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 14.988211,
+            "latitude": 46.00099,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Gabrovka, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_piran_kempinski_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_piran_kempinski_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Kempinski",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=866&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:df5bb297-3ddd-4825-7700-08ddc38ee146",
+          "longitude": 13.591149,
+          "latitude": 45.514295,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Kempinski",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 13.591149,
+            "latitude": 45.514295,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Kempinski, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_piran_kempinski_leq",
+      "scraper_config": {
+        "name": "SensWare_Noise_piran_kempinski_leq",
+        "description": "Near-real-time equivalent continuous sound level from SensWare at Kempinski",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=827&culture=en",
+        "fetch_interval": 60,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:df5bb297-3ddd-4825-7700-08ddc38ee146",
+          "longitude": 13.591149,
+          "latitude": 45.514295,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Kempinski",
+            "sensor_name": "Equivalent Continuous Noise Level (Leq)",
+            "longitude": 13.591149,
+            "latitude": 45.514295,
+            "altitude": null,
+            "sensor_description": "Near-real-time equivalent continuous sound level at Kempinski, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_leq",
+              "phenomenon": "Equivalent Continuous Noise Level (Leq)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_piran_kempinski_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_piran_kempinski_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Kempinski",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=865&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:df5bb297-3ddd-4825-7700-08ddc38ee146",
+          "longitude": 13.591149,
+          "latitude": 45.514295,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Kempinski",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 13.591149,
+            "latitude": 45.514295,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Kempinski, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_piran_sencna_pot_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_piran_sencna_pot_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Sen\u010dna pot",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=874&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:6b9c3834-fc52-4280-7702-08ddc38ee146",
+          "longitude": 13.594741,
+          "latitude": 45.514397,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Sen\u010dna pot",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 13.594741,
+            "latitude": 45.514397,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Sen\u010dna pot, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_piran_sencna_pot_leq",
+      "scraper_config": {
+        "name": "SensWare_Noise_piran_sencna_pot_leq",
+        "description": "Near-real-time equivalent continuous sound level from SensWare at Sen\u010dna pot",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=860&culture=en",
+        "fetch_interval": 60,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:6b9c3834-fc52-4280-7702-08ddc38ee146",
+          "longitude": 13.594741,
+          "latitude": 45.514397,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Sen\u010dna pot",
+            "sensor_name": "Equivalent Continuous Noise Level (Leq)",
+            "longitude": 13.594741,
+            "latitude": 45.514397,
+            "altitude": null,
+            "sensor_description": "Near-real-time equivalent continuous sound level at Sen\u010dna pot, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_leq",
+              "phenomenon": "Equivalent Continuous Noise Level (Leq)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_piran_sencna_pot_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_piran_sencna_pot_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Sen\u010dna pot",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=873&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:6b9c3834-fc52-4280-7702-08ddc38ee146",
+          "longitude": 13.594741,
+          "latitude": 45.514397,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Sen\u010dna pot",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 13.594741,
+            "latitude": 45.514397,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Sen\u010dna pot, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_piran_strma_pot_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_piran_strma_pot_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Strma pot",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1172&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:11478b7f-f782-43c1-6bc8-08dee1a4225b",
+          "longitude": 13.5968,
+          "latitude": 45.5128,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Strma pot",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 13.5968,
+            "latitude": 45.5128,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Strma pot, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_piran_strma_pot_leq",
+      "scraper_config": {
+        "name": "SensWare_Noise_piran_strma_pot_leq",
+        "description": "Near-real-time equivalent continuous sound level from SensWare at Strma pot",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1166&culture=en",
+        "fetch_interval": 60,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:11478b7f-f782-43c1-6bc8-08dee1a4225b",
+          "longitude": 13.5968,
+          "latitude": 45.5128,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Strma pot",
+            "sensor_name": "Equivalent Continuous Noise Level (Leq)",
+            "longitude": 13.5968,
+            "latitude": 45.5128,
+            "altitude": null,
+            "sensor_description": "Near-real-time equivalent continuous sound level at Strma pot, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_leq",
+              "phenomenon": "Equivalent Continuous Noise Level (Leq)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_piran_strma_pot_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_piran_strma_pot_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Strma pot",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1171&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:11478b7f-f782-43c1-6bc8-08dee1a4225b",
+          "longitude": 13.5968,
+          "latitude": 45.5128,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Strma pot",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 13.5968,
+            "latitude": 45.5128,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Strma pot, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_sencur_dom_krajanov_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_sencur_dom_krajanov_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Dom krajanov",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=819&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:68b5488a-ab1f-4c74-741a-08dd83181327",
+          "longitude": 14.418786,
+          "latitude": 46.243288,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Dom krajanov",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 14.418786,
+            "latitude": 46.243288,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Dom krajanov, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_sencur_dom_krajanov_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_sencur_dom_krajanov_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Dom krajanov",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=818&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:68b5488a-ab1f-4c74-741a-08dd83181327",
+          "longitude": 14.418786,
+          "latitude": 46.243288,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Dom krajanov",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 14.418786,
+            "latitude": 46.243288,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Dom krajanov, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_skl_avtobusna_postaja_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_skl_avtobusna_postaja_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Avtobusna postaja",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1100&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:58a0733e-e757-46a6-bb45-b0d100e7915e",
+          "longitude": 14.306628,
+          "latitude": 46.166985,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Avtobusna postaja",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 14.306628,
+            "latitude": 46.166985,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Avtobusna postaja, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_skl_avtobusna_postaja_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_skl_avtobusna_postaja_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Avtobusna postaja",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=1099&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:58a0733e-e757-46a6-bb45-b0d100e7915e",
+          "longitude": 14.306628,
+          "latitude": 46.166985,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Avtobusna postaja",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 14.306628,
+            "latitude": 46.166985,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Avtobusna postaja, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_skl_godesic_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_skl_godesic_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Gode\u0161i\u010d",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=347&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:c5d260a4-4f5c-4dcd-aada-b0d100e79161",
+          "longitude": 14.353607,
+          "latitude": 46.16635,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Gode\u0161i\u010d",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 14.353607,
+            "latitude": 46.16635,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Gode\u0161i\u010d, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_skl_godesic_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_skl_godesic_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Gode\u0161i\u010d",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=346&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:c5d260a4-4f5c-4dcd-aada-b0d100e79161",
+          "longitude": 14.353607,
+          "latitude": 46.16635,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Gode\u0161i\u010d",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 14.353607,
+            "latitude": 46.16635,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Gode\u0161i\u010d, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_zlc_petrovce_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_zlc_petrovce_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Petrov\u010de",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=150&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:dce2ce8e-2e01-45e3-9e16-b0d200b1cd36",
+          "longitude": 15.189275,
+          "latitude": 46.243347,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Petrov\u010de",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 15.189275,
+            "latitude": 46.243347,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Petrov\u010de, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_zlc_petrovce_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_zlc_petrovce_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Petrov\u010de",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=149&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:dce2ce8e-2e01-45e3-9e16-b0d200b1cd36",
+          "longitude": 15.189275,
+          "latitude": 46.243347,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Petrov\u010de",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 15.189275,
+            "latitude": 46.243347,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Petrov\u010de, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_zlc_zalec_rista_savina_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_zlc_zalec_rista_savina_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at \u017dalec - Rista Savina",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=505&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:0e3fc988-08b8-4e11-bcfc-b0d200b20242",
+          "longitude": 15.157503,
+          "latitude": 46.250806,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "\u017dalec - Rista Savina",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 15.157503,
+            "latitude": 46.250806,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at \u017dalec - Rista Savina, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_zlc_zalec_rista_savina_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_zlc_zalec_rista_savina_lnight",
+        "description": "Daily night-time noise indicator from SensWare at \u017dalec - Rista Savina",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=504&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:0e3fc988-08b8-4e11-bcfc-b0d200b20242",
+          "longitude": 15.157503,
+          "latitude": 46.250806,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "\u017dalec - Rista Savina",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 15.157503,
+            "latitude": 46.250806,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at \u017dalec - Rista Savina, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_zrece_unior_lden",
+      "scraper_config": {
+        "name": "SensWare_Noise_zrece_unior_lden",
+        "description": "Daily day-evening-night noise indicator from SensWare at Unior",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=937&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:401c434f-bc59-4a37-6636-08dddfb87acf",
+          "longitude": 15.388809,
+          "latitude": 46.375058,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Unior",
+            "sensor_name": "Day-evening-night Noise Level (Lden)",
+            "longitude": 15.388809,
+            "latitude": 46.375058,
+            "altitude": null,
+            "sensor_description": "Daily day-evening-night noise indicator at Unior, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lden",
+              "phenomenon": "Day-evening-night Noise Level (Lden)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "sensware_noise_zrece_unior_lnight",
+      "scraper_config": {
+        "name": "SensWare_Noise_zrece_unior_lnight",
+        "description": "Daily night-time noise indicator from SensWare at Unior",
+        "target_url": "https://iot.sensware.si/api/dataseries/get?dataSerieId=936&culture=en",
+        "fetch_interval": 3600,
+        "format": "json",
+        "root_tag": "sensorData.-1",
+        "source_timezone": "Europe/Ljubljana",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "SensWare Noise Station",
+          "node_serial": "sensware:401c434f-bc59-4a37-6636-08dddfb87acf",
+          "longitude": 15.388809,
+          "latitude": 46.375058,
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "Unior",
+            "sensor_name": "Night-time Noise Level (Lnight)",
+            "longitude": 15.388809,
+            "latitude": 46.375058,
+            "altitude": null,
+            "sensor_description": "Daily night-time noise indicator at Unior, measured in dB(A).",
+            "measurements": [
+              {
+                "value": "value",
+                "timestamp_utc": "dateTimeFrom"
+              }
+            ],
+            "sensor_type": {
+              "name": "environmental_noise_lnight",
+              "phenomenon": "Night-time Noise Level (Lnight)",
+              "unit": "dB(A)",
+              "value_min": 0,
+              "value_max": null
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

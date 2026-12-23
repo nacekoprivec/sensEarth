@@ -1,0 +1,74 @@
+{
+  "scraper_config": {
+    "name": "BicikeLJ_CityBikes_Scraper",
+    "description": "BicikeLJ station availability via CityBikes",
+    "target_url": "https://api.citybik.es/v2/networks/bicikelj",
+    "fetch_interval": 300,
+    "format": "json",
+    "root_tag": "network.stations",
+    "node_hash_fields": [
+      "node_label",
+      "node_serial"
+    ],
+    "sensor_hash_fields": [
+      "node_hash",
+      "sensor_name",
+      "longitude",
+      "latitude",
+      "altitude"
+    ]
+  },
+  "mapping_config": {
+    "node": {
+      "node_label": "BicikeLJ Station",
+      "node_serial": "id",
+      "longitude": "longitude",
+      "latitude": "latitude",
+      "altitude": null
+    },
+    "sensors": [
+      {
+        "sensor_label": "name",
+        "sensor_name": "Available Bikes Sensor",
+        "longitude": "longitude",
+        "latitude": "latitude",
+        "altitude": null,
+        "sensor_description": "Available Bikes from BicikeLJ station availability via CityBikes",
+        "measurements": [
+          {
+            "value": "free_bikes",
+            "timestamp_utc": "timestamp"
+          }
+        ],
+        "sensor_type": {
+          "name": "available_bikes",
+          "phenomenon": "Available Bikes",
+          "unit": "count",
+          "value_min": 0,
+          "value_max": null
+        }
+      },
+      {
+        "sensor_label": "name",
+        "sensor_name": "Empty Bike Docks Sensor",
+        "longitude": "longitude",
+        "latitude": "latitude",
+        "altitude": null,
+        "sensor_description": "Empty Bike Docks from BicikeLJ station availability via CityBikes",
+        "measurements": [
+          {
+            "value": "empty_slots",
+            "timestamp_utc": "timestamp"
+          }
+        ],
+        "sensor_type": {
+          "name": "empty_bike_docks",
+          "phenomenon": "Empty Bike Docks",
+          "unit": "count",
+          "value_min": 0,
+          "value_max": null
+        }
+      }
+    ]
+  }
+}

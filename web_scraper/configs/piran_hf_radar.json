@@ -1,0 +1,174 @@
+{
+  "configs": [
+    {
+      "config_name": "piran_hf_radar_radial",
+      "scraper_config": {
+        "name": "Piran_HF_Radar_radial",
+        "description": "Piran HF Radar Radial Current from European HFR Node ERDDAP",
+        "target_url": "https://erddap.hfrnode.eu/erddap/griddap/EUHFR_NRTcurrent_HFR-NAdr-PIRA_v3.json?RDVA%5Blast%5D%5B0%5D%5B0%3A1%3Alast%5D%5B0%3A1%3Alast%5D,DRVA%5Blast%5D%5B0%5D%5B0%3A1%3Alast%5D%5B0%3A1%3Alast%5D,QCflag%5Blast%5D%5B0%5D%5B0%3A1%3Alast%5D%5B0%3A1%3Alast%5D",
+        "fetch_interval": 1800,
+        "format": "hf_radar",
+        "root_tag": "table",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial",
+          "longitude",
+          "latitude"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "Piran HF Radar Radial Current",
+          "node_serial": "grid_cell_id",
+          "longitude": "longitude",
+          "latitude": "latitude",
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "cell_label",
+            "sensor_name": "Signed radial sea surface current velocity",
+            "longitude": "longitude",
+            "latitude": "latitude",
+            "altitude": null,
+            "sensor_description": "Positive away from Piran radar and negative toward it, based on RDVA.",
+            "metadata": {
+              "grid_cell": "grid_cell_id",
+              "radar_dataset": "EUHFR_NRTcurrent_HFR-NAdr-PIRA_v3"
+            },
+            "measurements": [
+              {
+                "value": "velocity",
+                "timestamp_utc": "time"
+              }
+            ],
+            "sensor_type": {
+              "name": "sea_surface_radial_current_velocity",
+              "phenomenon": "Signed radial sea surface current velocity",
+              "unit": "m/s",
+              "value_min": -10,
+              "value_max": 10
+            }
+          },
+          {
+            "sensor_label": "cell_label",
+            "sensor_name": "Radial sea surface current direction",
+            "longitude": "longitude",
+            "latitude": "latitude",
+            "altitude": null,
+            "sensor_description": "Direction of the measured radial flow toward which water moves, clockwise from true north. DRVA is reversed for negative RDVA.",
+            "metadata": {
+              "grid_cell": "grid_cell_id",
+              "radar_dataset": "EUHFR_NRTcurrent_HFR-NAdr-PIRA_v3"
+            },
+            "measurements": [
+              {
+                "value": "direction",
+                "timestamp_utc": "time"
+              }
+            ],
+            "sensor_type": {
+              "name": "sea_surface_radial_current_direction",
+              "phenomenon": "Radial sea surface current direction",
+              "unit": "degree",
+              "value_min": 0,
+              "value_max": 360
+            }
+          }
+        ]
+      }
+    },
+    {
+      "config_name": "piran_hf_radar_total",
+      "scraper_config": {
+        "name": "Piran_HF_Radar_total",
+        "description": "Gulf of Trieste HF Radar Total Current from European HFR Node ERDDAP",
+        "target_url": "https://erddap.hfrnode.eu/erddap/griddap/EUHFR_NRTcurrent_HFR-NAdr-Total_v3.json?EWCT%5Blast%5D%5B0%5D%5B0%3A1%3Alast%5D%5B0%3A1%3Alast%5D,NSCT%5Blast%5D%5B0%5D%5B0%3A1%3Alast%5D%5B0%3A1%3Alast%5D,QCflag%5Blast%5D%5B0%5D%5B0%3A1%3Alast%5D%5B0%3A1%3Alast%5D",
+        "fetch_interval": 1800,
+        "format": "hf_radar",
+        "root_tag": "table",
+        "node_hash_fields": [
+          "node_label",
+          "node_serial",
+          "longitude",
+          "latitude"
+        ],
+        "sensor_hash_fields": [
+          "node_hash",
+          "sensor_name",
+          "longitude",
+          "latitude",
+          "altitude"
+        ]
+      },
+      "mapping_config": {
+        "node": {
+          "node_label": "Gulf of Trieste HF Radar Total Current",
+          "node_serial": "grid_cell_id",
+          "longitude": "longitude",
+          "latitude": "latitude",
+          "altitude": null
+        },
+        "sensors": [
+          {
+            "sensor_label": "cell_label",
+            "sensor_name": "Sea surface current speed",
+            "longitude": "longitude",
+            "latitude": "latitude",
+            "altitude": null,
+            "sensor_description": "Horizontal speed derived from eastward and northward components of the combined Piran and regional HF radar network.",
+            "metadata": {
+              "grid_cell": "grid_cell_id",
+              "radar_dataset": "EUHFR_NRTcurrent_HFR-NAdr-Total_v3"
+            },
+            "measurements": [
+              {
+                "value": "velocity",
+                "timestamp_utc": "time"
+              }
+            ],
+            "sensor_type": {
+              "name": "sea_surface_current_speed",
+              "phenomenon": "Sea surface current speed",
+              "unit": "m/s",
+              "value_min": 0,
+              "value_max": null
+            }
+          },
+          {
+            "sensor_label": "cell_label",
+            "sensor_name": "Sea surface current direction",
+            "longitude": "longitude",
+            "latitude": "latitude",
+            "altitude": null,
+            "sensor_description": "Horizontal current direction toward which water moves, clockwise from true north.",
+            "metadata": {
+              "grid_cell": "grid_cell_id",
+              "radar_dataset": "EUHFR_NRTcurrent_HFR-NAdr-Total_v3"
+            },
+            "measurements": [
+              {
+                "value": "direction",
+                "timestamp_utc": "time"
+              }
+            ],
+            "sensor_type": {
+              "name": "sea_surface_current_direction",
+              "phenomenon": "Sea surface current direction",
+              "unit": "degree",
+              "value_min": 0,
+              "value_max": 360
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

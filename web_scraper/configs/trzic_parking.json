@@ -1,0 +1,76 @@
+{
+  "scraper_config": {
+    "name": "Trzic_Parking_OnTime_Scraper",
+    "description": "Trzic parking occupancy and capacity from the OnTime/To\u010den API",
+    "target_url": "https://api.ontime.si/api/v1/parking/?lat_min=46.35&lat_max=46.38&lng_min=14.29&lng_max=14.33&page_size=100",
+    "fetch_interval": 300,
+    "format": "json",
+    "root_tag": "results",
+    "node_hash_fields": [
+      "node_label",
+      "node_serial",
+      "longitude",
+      "latitude"
+    ],
+    "sensor_hash_fields": [
+      "node_hash",
+      "sensor_name",
+      "longitude",
+      "latitude",
+      "altitude"
+    ]
+  },
+  "mapping_config": {
+    "node": {
+      "node_label": "Trzic Parking Facility",
+      "node_serial": "parking_id",
+      "longitude": "lng",
+      "latitude": "lat",
+      "altitude": null
+    },
+    "sensors": [
+      {
+        "sensor_label": "name",
+        "sensor_name": "Parking Occupancy",
+        "longitude": "lng",
+        "latitude": "lat",
+        "altitude": null,
+        "sensor_description": "Parking occupancy count reported by the OnTime/To\u010den API.",
+        "measurements": [
+          {
+            "value": "occupancy",
+            "timestamp_utc": "refreshed_date"
+          }
+        ],
+        "sensor_type": {
+          "name": "parking_occupancy",
+          "phenomenon": "Parking Occupancy",
+          "unit": "count",
+          "value_min": 0,
+          "value_max": null
+        }
+      },
+      {
+        "sensor_label": "name",
+        "sensor_name": "Parking Capacity",
+        "longitude": "lng",
+        "latitude": "lat",
+        "altitude": null,
+        "sensor_description": "Total parking capacity reported by the OnTime/To\u010den API.",
+        "measurements": [
+          {
+            "value": "capacity",
+            "timestamp_utc": "refreshed_date"
+          }
+        ],
+        "sensor_type": {
+          "name": "parking_capacity",
+          "phenomenon": "Parking Capacity",
+          "unit": "count",
+          "value_min": 0,
+          "value_max": null
+        }
+      }
+    ]
+  }
+}

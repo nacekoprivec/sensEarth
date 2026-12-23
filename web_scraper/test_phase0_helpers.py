@@ -68,5 +68,33 @@ class CSVExtractorSparseRowTests(unittest.TestCase):
         self.assertEqual(rows[1]["vodostaj (cm)"], "76")
 
 
+class JSONLatestRecordTests(unittest.TestCase):
+    def test_select_latest_record(self):
+        from extractors.json_extractor import JSONExtractor
+
+        extractor = JSONExtractor()
+        data = b'{"sensorData": [{"value": 10}, {"value": 20}]}'
+        self.assertEqual(extractor.extract(data, "sensorData.-1"), [{"value": 20}])
+        self.assertEqual(extractor.extract(b'{"sensorData": []}', "sensorData.-1"), [])
+        self.assertEqual(extractor.extract(data, "sensorData.2"), [])
+
+
+class SourceTimezoneTests(unittest.TestCase):
+    def test_local_time_converts_to_utc_across_seasons(self):
+        from utils import normalize_timestamp
+
+        self.assertEqual(normalize_timestamp("2026-01-10T12:00:00", "Europe/Ljubljana"), "2026-01-10 11:00:00")
+        self.assertEqual(normalize_timestamp("2026-07-10T12:00:00", "Europe/Ljubljana"), "2026-07-10 10:00:00")
+        self.assertEqual(normalize_timestamp("2026-07-10T12:00:00Z", "Europe/Ljubljana"), "2026-07-10 12:00:00")
+        self.assertEqual(normalize_timestamp("2026-07-10T12:00:00"), "2026-07-10 12:00:00")
+
+    def test_ambiguous_and_nonexistent_local_times_are_rejected(self):
+        from utils import normalize_timestamp
+
+        for timestamp in ("2026-03-29T02:30:00", "2026-10-25T02:30:00"):
+            with self.assertRaises(ValueError):
+                normalize_timestamp(timestamp, "Europe/Ljubljana")
+
+
 if __name__ == "__main__":
     unittest.main()

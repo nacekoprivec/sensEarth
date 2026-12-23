@@ -1,13 +1,15 @@
 import time
 from requests.exceptions import RequestException
-from datetime import datetime
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 import os
 import json
 
 
 def load_configs(folder="configs", selected=None, include_csv=False):
     """
-    Loads every .json config pair from the given folder.
+    Loads standalone config pairs and grouped config pairs from JSON files.
+    A group can be selected by its filename or by an entry's config_name.
 
     include_csv controls format policy:
       - False (default): skip CSV configs — used by the continuous scraper.
@@ -20,17 +22,20 @@ def load_configs(folder="configs", selected=None, include_csv=False):
             continue
         name = os.path.splitext(file)[0]
 
-        if selected and name not in selected:
+        if selected and name not in selected and not any(item.startswith(f"{name}_") for item in selected):
             continue
         with open(os.path.join(folder_path, file), "r") as f:
             data = json.load(f)
 
-        format_type = data.get("scraper_config", {}).get("format", "").lower()
-        is_csv = format_type == "csv"
-        # Continuous mode wants non-CSV; historic mode wants CSV only.
-        if is_csv != include_csv:
-            continue
-        configs.append((data["scraper_config"], data["mapping_config"]))
+        for config in data.get("configs", [data]):
+            if selected and name not in selected and config.get("config_name") not in selected:
+                continue
+            format_type = config.get("scraper_config", {}).get("format", "").lower()
+            is_csv = format_type == "csv"
+            # Continuous mode wants non-CSV; historic mode wants CSV only.
+            if is_csv != include_csv:
+                continue
+            configs.append((config["scraper_config"], config["mapping_config"]))
 
     return configs
  
@@ -90,7 +95,7 @@ def normalize(payload: dict):
                 item["timestamp_utc"] = datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S")
 
 
-def normalize_timestamp(ts: str) -> str:
+def normalize_timestamp(ts: str, source_timezone: str | None = None) -> str:
     if ts is None or ts.strip() == "" or ts.lower().strip() == "null":
         return datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S")
 
@@ -111,8 +116,25 @@ def normalize_timestamp(ts: str) -> str:
     for fmt in formats:
         try:
             dt = datetime.strptime(ts, fmt)
-            return dt.strftime("%Y-%m-%d %H:%M:%S")
         except ValueError:
             continue
+        if source_timezone:
+            zone = ZoneInfo(source_timezone)
+            local = dt.replace(tzinfo=zone)
+            # An offset-free timestamp cannot identify which occurrence of an
+            # ambiguous clock time was measured during a daylight-saving change.
+            if local.utcoffset() != local.replace(fold=1).utcoffset():
+                raise ValueError(f"Ambiguous or nonexistent local timestamp: {ts}")
+            dt = local.astimezone(timezone.utc)
+        return dt.strftime("%Y-%m-%d %H:%M:%S")
+
+    # CityBikes sometimes appends Z to an already explicit UTC offset.
+    iso_timestamp = ts[:-1] if ts.endswith("+00:00Z") else ts
+    try:
+        dt = datetime.fromisoformat(iso_timestamp.replace("Z", "+00:00"))
+        if dt.tzinfo is not None:
+            return dt.astimezone(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    except ValueError:
+        pass
 
     raise ValueError(f"Unrecognized timestamp format: {ts}")
